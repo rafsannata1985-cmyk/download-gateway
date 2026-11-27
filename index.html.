@@ -80,7 +80,7 @@ button:hover { background: #2464d5; }
 </div>
 
 <script>
-const DOWNLOAD_URL = "https://example.com/file.zip";
+const DOWNLOAD_URL = "https://dl.xh.ax/d/wutl5v4vuuk1?v=I4E8GFqh6a1AstDuIlAcDNklqKbb3m1WzZcQn__uK2NTt251OWMm1DWCS6__jV7mwSimqk52zR1I-jLf8sWbYVV_RxewC9DBFOggljw-9oLapWULBmz3T4XsE8LN8knh_RrG-c4v_jSyoxqTXed3nErllaCZU6yhwBdQKRzEf4ym";
 
 function startDownload() {
   const url = new URL(DOWNLOAD_URL);
